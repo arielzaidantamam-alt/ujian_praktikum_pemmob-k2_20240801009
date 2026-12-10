@@ -1,0 +1,18 @@
+{
+  "@@locale": "id",
+  "appTitle": "Laporan Fasilitas Kampus",
+  "submitReport": "Kirim Laporan",
+  "delete": "Hapus",
+  "locationTitle": "Judul Lokasi",
+  "issueDetail": "Detail Kendala",
+  "facilityType": "Tipe Fasilitas",
+  "cleanliness": "Kebersihan",
+  "electricity": "Listrik & AC",
+  "classroom": "Sarana Kelas",
+  "pending": "Menunggu",
+  "handling": "Diproses",
+  "done": "Selesai",
+  "reportSummary": "Ringkasan Laporan",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap"
+}
